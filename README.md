@@ -40,4 +40,4 @@ The three directories under `addons/` contain the Workshop addon configs and PBO
 
 ## License
 
-The original configuration files in this repository are available under the [MIT License](LICENSE). The license grant covers those files. Audio recordings and third-party mods are subject to their respective rights and terms.
+The original configuration files in this repository are available under the [MITNC-1.0 License](LICENSE). The license grant covers those files. Audio recordings and third-party mods are subject to their respective rights and terms.
